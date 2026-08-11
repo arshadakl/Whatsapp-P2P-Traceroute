@@ -1,3 +1,5 @@
+
+
 # WhatsApp P2P Traceroute
 
 A network traffic analyzer for **WhatsApp / Meta** flows. It captures packets on
@@ -69,7 +71,7 @@ traffic-analysis and learning tool, not a locator.
 git clone https://github.com/arshadakl/Whatsapp-P2P-Traceroute.git
 cd Whatsapp-P2P-Traceroute
 
-pip install -r requirements.txt          # or: pip install -e ".[dev]"
+pip install -e .                         # installs dependencies from pyproject.toml
 cp .env.example .env                      # optional tuning
 
 # Optional: enable location/ASN data
